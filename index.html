@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Osama Sherif — AI-powered Video Editor & Content Creator</title>
+<meta name="description" content="Osama Sherif — video editor, AI content creator and game builder from Giza, Egypt. Real-estate reels, e-commerce ads, AI animation, gaming trailers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&family=Cairo:wght@400;600;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=5">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="mark" href="#top">OS<span>●</span></a>
+  <nav id="nav"></nav>
+  <button id="langBtn" class="lang" type="button">عربي</button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="kicker" data-k="hero.kicker"></p>
+      <h1 class="name" data-k="fullName"></h1>
+      <div class="big" id="heroLines"></div>
+      <p class="role" data-k="role"></p>
+      <p class="sub" data-k="hero.sub"></p>
+      <div class="ctas">
+        <a class="btn primary wa" target="_blank" rel="noopener"><span data-k="hero.cta"></span> ↗</a>
+        <a class="btn ghost" href="#work" data-k="hero.cta2"></a>
+      </div>
+    </div>
+    <figure class="hero-frame">
+      <div class="rec"><i></i> REC <span id="tc">00:00:00:00</span></div>
+      <img src="img/hero.jpg" alt="Osama Sherif" onerror="this.remove()">
+      <div class="mono">OS</div>
+      <div class="corners"><b></b><b></b><b></b><b></b></div>
+    </figure>
+  </section>
+
+  <section id="story" class="block">
+    <h2 data-k="storyTitle"></h2>
+    <div class="chapters" id="chapters"></div>
+    <ul class="traits" id="traits"></ul>
+  </section>
+
+  <section id="services" class="block">
+    <h2 data-k="servicesTitle"></h2>
+    <div class="services" id="servicesList"></div>
+  </section>
+
+  <section id="work" class="block">
+    <h2 data-k="workTitle"></h2>
+    <div class="work" id="workList"></div>
+  </section>
+
+  <section id="skills" class="block">
+    <h2 data-k="skillsTitle"></h2>
+    <div class="skills" id="skillsList"></div>
+  </section>
+
+  <section id="journey" class="block">
+    <h2 data-k="journeyTitle"></h2>
+    <p class="note" data-k="journeyNote"></p>
+    <ol class="timeline" id="journeyList"></ol>
+  </section>
+
+  <section id="contact" class="block contact">
+    <div class="avatar"><img src="img/avatar-art.jpg" alt="Osama Sherif" onerror="this.parentNode.remove()"></div>
+    <h2 class="huge" data-k="contactTitle"></h2>
+    <p class="sub" data-k="contactSub"></p>
+    <a class="btn primary wa xl" target="_blank" rel="noopener">WhatsApp · <span class="num"></span></a>
+  </section>
+</main>
+
+<footer><p data-k="footer"></p></footer>
+
+<!-- editor-style scroll timeline -->
+<div class="scrub" aria-hidden="true"><div class="scrub-fill"></div><div class="scrub-head"></div><div class="scrub-marks" id="marks"></div></div>
+
+<script src="assets/content.js?v=5"></script>
+<script src="assets/projects.js?v=5"></script>
+<script src="assets/main.js?v=5"></script>
+</body>
+</html>
